@@ -1,0 +1,30 @@
+# ====================== 前端 (Vue + Vite) ======================
+node_modules/
+dist/
+.env*
+vite.config.js.*.local
+
+# ====================== 后端 (Spring Boot + Maven) ======================
+target/
+*.jar
+*.log
+springboot/target/
+springboot/*.jar
+springboot/*.log
+
+# ====================== IDE 配置 ======================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ====================== 系统垃圾 ======================
+.DS_Store
+Thumbs.db
+*.db
+
+# ====================== 其他临时文件 ======================
+*.log
+*.tmp
+*.temp
